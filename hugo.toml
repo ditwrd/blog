@@ -1,0 +1,3 @@
+baseURL = 'https://ditwrd.dev/'
+locale = 'en-us'
+title = 'blog'
