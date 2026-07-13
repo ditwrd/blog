@@ -1,5 +1,5 @@
 ---
-title: "Crossplane: Managing Infrastructure With Kubernetes"
+title: "Crossplane: Managing Cloud Infrastructure With Kubernetes"
 date: 2026-07-11
 draft: false
 description: "Terraform works. But what if your infrastructure could fix itself when it drifts? Here's what I learned migrating from Terragrunt to Crossplane."
