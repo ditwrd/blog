@@ -14,4 +14,4 @@ I'm **Aditya Wardianto** or just **Adit**, a so called YAML Engineer based in In
 
 ## Resume
 
-{{< embed-pdf url="./resume.pdf" >}}
+{{< embed-pdf url="./rendercv_ouptu/Aditya_Wardianto_CV" >}}
