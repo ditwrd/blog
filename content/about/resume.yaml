@@ -84,6 +84,7 @@ cv:
         summary: "**Personal collection of reusable AI-agent workflows for infrastructure automation, debugging, documentation, and software development.**"
         highlights:
     invited_talks:
+      - reversed_number: "From Terraform to Crossplane: Bringing the Control Plane to Infrastructure (2026)"
       - reversed_number: "Raft: The Algorithm That Power Kubernetes - Kubernetes Community Days Indonesia (2024)"
       - reversed_number: "Getting Started with Cloud DevOps: Ansible & Terraform Basics - Road to Jatim Developer Day (2024)"
     education:

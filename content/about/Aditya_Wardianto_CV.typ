@@ -6,7 +6,7 @@
   name: "Aditya Wardianto",
   title: "Aditya Wardianto - CV",
   footer: context { [#emph[Aditya Wardianto -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Aug 2026] ],
+  top-note: [ #emph[Last updated in Sept 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 8,
-    day: 5,
+    month: 9,
+    day: 1,
   ),
 )
 
@@ -242,6 +242,8 @@
 
 #reversed-numbered-entries(
   [
+
++ From Terraform to Crossplane: Bringing the Control Plane to Infrastructure (2026)
 
 + Raft: The Algorithm That Power Kubernetes - Kubernetes Community Days Indonesia (2024)
 
